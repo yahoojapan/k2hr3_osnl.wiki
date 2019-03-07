@@ -18,22 +18,27 @@ OpenStackとK2HR間のデータ同期の仕組みは、次のようになって�
 
 # FAQ
 
-## k2hr3_osnlが動作するOpenStackのバージョンを教えてください。
+## k2hr3_osnlの動作環境を教えてください。
 
-私たちは、OpenStack Rockyで動作確認しました。それ以外のバージョンでは確認していませんが、重要となるのは、通知メッセージのフォーマットとドライバの設定になります。我々は関連するソフトウエアの設定をほぼデフォルトの状態で動作確認しました（neutronに関しては設定変更しています）。
+我々のテストしている環境は次のとおりです。
+
+* Linux
+  * Debian-9, Fedora-28(29), CentOS-7, Ubuntu-18.04
+* OpenStack
+  * OpenStack Rocky
+* MessageQueue
+  * RabbitMQ 3.6.5
+* Python
+  * Python 3.5 or 3.x higher
+
+## 通知メッセージのフォーマットとドライバの設定を教えてください。
+
+次の通りです。neutronは、設定変更が必要な場合があります。
 
 * OpenStack nova, neutronの通知メッセージのフォーマット
   * https://k2hr3-osnl.readthedocs.io/en/latest/usage.html#parsing-a-message-from-openstack-neutron をみてください。
   * https://k2hr3-osnl.readthedocs.io/en/latest/usage.html#parsing-versioned-messages-from-openstack-nova をみてください。
 * oslo.messaging
   * https://k2hr3-osnl.readthedocs.io/en/latest/usage.html#listening-to-openstack-service-backend をみてください。
-
-## k2hr3_osnlが動作するPythonのバージョンを教えてください。
-
-Python-3.5以上です。
-
-## k2hr3_osnlが動作するメッセージキューサーバを教えてください。
-
-私たちは、RabbitMQを使いました。[oslo.messagingがサポートしている](https://docs.openstack.org/oslo.messaging/latest/admin/drivers.html)必要があります。
 
 
