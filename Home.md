@@ -1,6 +1,6 @@
 # K2HR3 OpenStack Notification Listener[![To Japanese](https://github.com/yahoojapan/k2hr3_osnl/wiki/images/en.png)](Home_jpn)
 
-K2HR3 OpenStack Notification Listener (k2hr3_osnl) is a program to syncronize the information of OpenStack instances with K2HR3. Here is the data synchronization flow.
+K2HR3 OpenStack Notification Listener (k2hr3_osnl) is a program to synchronize the information of OpenStack instances with K2HR3. Here is the data synchronization flow.
 
 * When booting an instance
   * cloud-init will add the instance information to K2HR3
