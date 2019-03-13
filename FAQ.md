@@ -1,6 +1,4 @@
-# FAQ
-
-## Tell me the recommended environment for k2hr3_osnl.
+# Tell me the recommended environment for k2hr3_osnl.
 
 we tested the k2hr3_osnl in the following environments.
 
@@ -13,7 +11,7 @@ we tested the k2hr3_osnl in the following environments.
 * Python
   * Python 3.5 or 3.x higher
 
-## Tell me the OpenStack Notification messages formats and the oslo.messaging drivers settings.
+# Tell me the OpenStack Notification messages formats and the oslo.messaging drivers settings.
 
 See the following pages. You might need to change OpenStack neutron settings(especially the oslo.messaging driver setting).
 
