@@ -1,4 +1,4 @@
-# K2HR3 OpenStack通知リスナー[![To English](../wiki/images/jp.png)](Home)
+# K2HR3 OpenStack通知リスナー [![To English](../wiki/images/jp.png)](Home)
 
 K2HR3 OpenStack通知リスナー（k2hr3_osnl）は、OpenStackのインスタンス情報をK2HR3に同期させるためのプログラムです。
 OpenStackとK2HR間のデータ同期の仕組みは、次のようになっています。
@@ -41,4 +41,6 @@ OpenStackとK2HR間のデータ同期の仕組みは、次のようになって�
 * oslo.messaging
   * https://k2hr3-osnl.readthedocs.io/en/latest/usage.html#listening-to-openstack-service-backend をみてください。
 
+# AntPickax
 
+[AntPickax](https://antpick.ax/) は、[ヤフージャパン](https://about.yahoo.co.jp/)でオープンソースを開発しています。
