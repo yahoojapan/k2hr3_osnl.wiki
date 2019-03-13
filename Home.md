@@ -18,6 +18,8 @@ See the https://k2hr3-osnl.readthedocs.io/en/latest/usage.html for details.
 
 # FAQ
 
+See the [FAQ](FAQ) page.
+
 ## Tell me the recommended environment for k2hr3_osnl
 
 we tested the k2hr3_osnl in the following environments.
